@@ -40,3 +40,6 @@
 # Cs_014  
 ![Cs_014](https://github.com/hmdyt/b4ex_semiconductor/blob/main/img/week1/plane_hist/Cs_014.svg)  
 [Cs_014 configuration](https://github.com/hmdyt/b4ex_semiconductor/blob/main/data/week1/Cs_014.cnf)  
+# Cs_015  
+![Cs_015](https://github.com/hmdyt/b4ex_semiconductor/blob/main/img/week1/plane_hist/Cs_015.svg)  
+[Cs_015 configuration](https://github.com/hmdyt/b4ex_semiconductor/blob/main/data/week1/Cs_015.cnf)  
