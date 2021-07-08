@@ -1,3 +1,12 @@
+### week1/calibrated_hist_low_gain/Am_007.svg
+![week1/calibrated_hist_low_gain/Am_007.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/calibrated_hist_low_gain/Am_007.svg)
+
+### week1/calibrated_hist_low_gain/Cs_006.svg
+![week1/calibrated_hist_low_gain/Cs_006.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/calibrated_hist_low_gain/Cs_006.svg)
+
+### week1/high_gain_clb/final.svg
+![week1/high_gain_clb/final.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/high_gain_clb/final.svg)
+
 ### week1/low_gain_clb/13.9, 17.6, 59.5.svg
 ![week1/low_gain_clb/13.9, 17.6, 59.5.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/low_gain_clb/13.9%2C%2017.6%2C%2059.5.svg)
 
@@ -9,6 +18,9 @@
 
 ### week1/low_gain_clb/17, 22, 59.svg
 ![week1/low_gain_clb/17, 22, 59.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/low_gain_clb/17%2C%2022%2C%2059.svg)
+
+### week1/low_gain_clb/final.svg
+![week1/low_gain_clb/final.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/low_gain_clb/final.svg)
 
 ### week1/plane_hist/Am_001.svg
 ![week1/plane_hist/Am_001.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/test_tomoe/img/week1/plane_hist/Am_001.svg)
