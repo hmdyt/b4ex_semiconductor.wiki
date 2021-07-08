@@ -52,6 +52,9 @@
 ### week1/plane_hist/Am_010.svg
 ![week1/plane_hist/Am_010.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/main/img/week1/plane_hist/Am_010.svg)
 
+### week1/plane_hist/Am_alpha_001.svg
+![week1/plane_hist/Am_alpha_001.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/main/img/week1/plane_hist/Am_alpha_001.svg)
+
 ### week1/plane_hist/Bg_001.svg
 ![week1/plane_hist/Bg_001.svg](https://github.com/hmdyt/b4ex_semiconductor/blob/main/img/week1/plane_hist/Bg_001.svg)
 
